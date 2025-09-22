@@ -1,6 +1,8 @@
 [package]
 name = "bugi"
-version = "0.1.0"
+description = "A language independant build and dependency management tool"
+license = "GPL-3.0-or-later"
+version = "0.0.1"
 edition = "2024"
 
 
